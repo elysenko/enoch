@@ -1,0 +1,2 @@
+complexity: simple
+reason: Single feature request (<500 words), clear scope - import unstructured data and convert to structured format. No multi-system integration, no phases, single capability.

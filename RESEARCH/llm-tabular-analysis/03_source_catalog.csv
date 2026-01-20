@@ -1,0 +1,19 @@
+source_id,title,url,quality_grade,source_type,relevance
+S01,"Microsoft Research - LLM Structured Data",https://www.microsoft.com/en-us/research/blog/improving-llm-understanding-of-structured-data-and-exploring-advanced-prompting-methods/,A,Research Blog,High
+S02,"arxiv - LLMs on Tabular Data Survey",https://arxiv.org/html/2402.17944v2,A,Research Paper,High
+S03,"scikit-learn Permutation Importance",https://scikit-learn.org/stable/modules/permutation_importance.html,A,Official Docs,High
+S04,"scikit-learn Random Forest Feature Importance",https://scikit-learn.org/stable/auto_examples/ensemble/plot_forest_importances.html,A,Official Docs,High
+S05,"Polars vs Pandas - Real Python",https://realpython.com/polars-vs-pandas/,B,Tutorial,High
+S06,"Polars vs Pandas - JetBrains",https://blog.jetbrains.com/pycharm/2024/07/polars-vs-pandas/,B,Technical Blog,High
+S07,"Guardrails AI GitHub",https://github.com/guardrails-ai/guardrails,A,GitHub Repo,High
+S08,"AutoViz GitHub",https://github.com/AutoViML/AutoViz,B,GitHub Repo,Medium
+S09,"LangChain Pandas Agent",https://python.langchain.com/docs/integrations/tools/pandas/,A,Official Docs,High
+S10,"Plotly vs Matplotlib - Fabi.ai",https://www.fabi.ai/blog/plotly-vs-matplotlib-a-quick-comparison-with-visual-guides,C,Blog,Medium
+S11,"GeeksforGeeks Encoding Detection",https://www.geeksforgeeks.org/python/detect-encoding-of-csv-file-in-python/,C,Tutorial,Medium
+S12,"Intel Tech - Table Prompting",https://medium.com/intel-tech/tabular-data-rag-llms-improve-results-through-data-table-prompting-bcb42678914b,B,Technical Blog,High
+S13,"Neptune.ai - LLM Structured Data",https://neptune.ai/blog/llm-for-structured-data,B,Technical Blog,High
+S14,"Polars Ecosystem Docs",https://docs.pola.rs/user-guide/ecosystem/,A,Official Docs,High
+S15,"scikit-learn v1.4 Polars Support",https://scikit-learn.org/stable/whats_new/v1.4.html,A,Official Docs,High
+S16,"Medium - AutoAnalyst CSV Analysis",https://medium.com/@mail2mhossain/automating-csv-data-analysis-with-llms-a-comprehensive-workflow-4f6d613f1dd3,C,Blog,Medium
+S17,"Datadog - LLM Guardrails",https://www.datadoghq.com/blog/llm-guardrails-best-practices/,B,Technical Blog,High
+S18,"Guardrails AI - Structured Data",https://www.guardrailsai.com/docs/how_to_guides/generate_structured_data,A,Official Docs,High
