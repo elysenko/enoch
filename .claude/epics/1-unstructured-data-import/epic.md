@@ -4,7 +4,7 @@ status: backlog
 created: 2026-01-20T22:10:41Z
 progress: 0%
 prd: .claude/prds/1-unstructured-data-import.md
-github: [Will be updated when synced to GitHub]
+github: https://github.com/elysenko/enoch/issues/1
 ---
 
 # Epic: 1-unstructured-data-import
@@ -91,13 +91,13 @@ Implement an unstructured data import system that accepts text, markdown, CSV, a
 
 ## Tasks Created
 
-- [ ] 001.md - Create import module structure with base parser class (parallel: true)
-- [ ] 002.md - Implement JSON and text parsers with format detection (parallel: false)
-- [ ] 003.md - Implement CSV and markdown parsers (parallel: true)
-- [ ] 004.md - Create import API endpoint with request/response models (parallel: false)
-- [ ] 005.md - Implement schema mapper and validation (parallel: false)
-- [ ] 006.md - Add async processor for batch imports (parallel: false)
-- [ ] 007.md - Write unit and integration tests (parallel: false)
+- [ ] #2 - Create import module structure with base parser class (parallel: true)
+- [ ] #3 - Implement JSON and text parsers with format detection (parallel: false)
+- [ ] #4 - Implement CSV and markdown parsers (parallel: true)
+- [ ] #5 - Create import API endpoint with request/response models (parallel: false)
+- [ ] #6 - Implement schema mapper and validation (parallel: false)
+- [ ] #7 - Add async processor for batch imports (parallel: false)
+- [ ] #8 - Write unit and integration tests (parallel: false)
 
 Total tasks: 7
 Parallel tasks: 2
